@@ -181,7 +181,7 @@ For readers interested in the original implementation changes: [SciPy solver fix
 Thanks to the original bug reporters and the NumPy and SciPy maintainers and reviewers.
 
 **AI disclosure.**
-AI-assisted tools were used in the original contributions, as disclosed in the upstream pull requests, and in preparing the experimental scripts, analysis, and article draft.
+AI-assisted tools were used in the original contributions, as disclosed in the upstream pull requests, and in preparing the experimental scripts, and analysis.
 
 ### About the author
 
